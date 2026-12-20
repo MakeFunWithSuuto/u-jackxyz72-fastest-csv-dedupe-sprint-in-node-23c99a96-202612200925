@@ -1,0 +1,10 @@
+{
+  "competition": "u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96",
+  "title": "Fastest CSV Dedupe Sprint in Node",
+  "entrypoint": "main.ts",
+  "artifact": "/output/entry.txt",
+  "chars": 995,
+  "bytes": 995,
+  "deterministic": true,
+  "design": "Single-pass Buffer.indexOf(10) scanner with 1:1 latin1 Set keys, single-probe Set.add().size check, zero-copy contiguous Buffer.subarray run coalescing, and 512-slice batched fs.writevSync output."
+}
